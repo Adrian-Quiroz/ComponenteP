@@ -1,0 +1,223 @@
+.contenedor-inicio-animado {
+  position: relative;
+  width: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent; 
+}
+
+.fondo-animado {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 0; 
+  pointer-events: none;
+}
+
+.hero {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.particula {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 0, 64, 0.4) 0%, rgba(142, 109, 221, 0.26) 70%);
+  animation: flotar 20s infinite linear;
+  bottom: -150px;
+} 
+
+.particula:nth-child(1) { width: 150px; height: 150px; left: 10%; animation-duration: 20s; }
+.particula:nth-child(2) { width: 220px; height: 220px; left: 30%; animation-duration: 28s; animation-delay: 2s; }
+.particula:nth-child(3) { width: 120px; height: 120px; left: 55%; animation-duration: 15s; animation-delay: 4s; }
+.particula:nth-child(4) { width: 280px; height: 280px; left: 75%; animation-duration: 35s; animation-delay: 1s; }
+.particula:nth-child(5) { width: 160px; height: 160px; left: 90%; animation-duration: 22s; animation-delay: 6s; }
+
+
+@keyframes flotar {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-130vh) scale(1.2);
+    opacity: 0;
+  }
+}
+.card button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+  margin-top: 10px;
+}
+
+.card button:hover {
+  background-color: #535bf2;
+}
+
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 2px solid #29292e;
+  padding-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  color: #00adb5;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.nav-links button:hover {
+  color: #05ceffff;
+  text-decoration: underline;
+}
+
+
+.contenido-principal {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 0;
+}
+
+
+.hero h2 {
+  font-size: 3rem;
+  color: #00adb5;
+  margin-bottom: 10px;
+}
+
+.linea-divisoria {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #29292e, transparent);
+  width: 80%;
+  margin: 40px 0;
+}
+
+
+.tarjeta-proyecto, .calculadora-box {
+  background-color: #1a1a1e;
+  border: 1px solid #29292e;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 500px; 
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.calculadora-box h2 {
+  color: #00adb5;
+  margin-top: 0;
+}
+
+
+.calculadora-box input {
+  background-color: #121214;
+  border: 1px solid #29292e;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  width: 100%;
+  margin-bottom: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.calculadora-box input:focus {
+  border-color: #00adb5; 
+}
+
+.btn-accion {
+  background-color: #00adb5;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%; 
+  transition: background-color 0.2s, transform 0.1s;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-accion:hover {
+  background-color: #05ceffff;
+}
+.btn-accion:active {
+  transform: scale(0.98); 
+}
+
+.resultado-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #29292e;
+  border-radius: 8px;
+  border-left: 4px solid #00adb5;
+}
+
+.resultado-box h3 {
+  margin: 0;
+  color: #ffffff;
+}
+
+
+.footer {
+  text-align: center;
+  border-top: 1px solid #29292e;
+  padding-top: 20px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+
+
